@@ -1,0 +1,289 @@
+body {
+    text-align: center;
+    background-color: #B3D9F2;
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    list-style-type: none;
+}
+
+address {
+    grid-column: 1 / span 4;
+}
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header div {
+    width: 100%;
+    place-content: center;
+}
+
+header div img {
+    width: 90%;
+    height: 90px;
+    justify-self: center;
+    align-self: center;
+}
+
+header div input {
+    width: 90%;
+    height: 40%;
+    justify-self: center;
+    align-self: center;
+    border-radius: 16px;
+}
+
+header div button a {
+    text-decoration: none;
+    color: black;
+}
+
+#top {
+    background-color: #6EB4F1;
+    display: grid;
+    grid-template-columns: 1fr 5fr 2fr 2fr;
+}
+
+#bottom {
+    background-color: rgb(147, 203, 253);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+#bottom a {
+    align-self: center;
+    padding: 10px;
+    width: fit-content;
+    justify-self: center;
+}
+
+article {
+    background-color: #4A90D9;
+    background-image: url(/img/background.jpeg);
+    background-repeat: no-repeat ;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+    color: rgb(255, 255, 255);
+}
+
+#offers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /*advanced*/
+    gap: 20px;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+}
+
+#offers h3 {
+    grid-column: 1 / -1;
+    text-align: left;
+    padding-left: 0%;
+    margin-bottom: 20px;
+    align-self: center;
+}
+
+#offers div {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    justify-self: center;
+    transition: all 0.3s ease; /*advanced*/
+    justify-self: center;
+    display: grid;
+}
+
+#offers div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 24px rgba(74, 144, 217, 0.3);
+    background: #f0f8ff;
+}
+
+#offers div img {
+    width: 100%;
+    height: 200px;
+    justify-self: center;
+    align-self: center;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+#products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    padding: 40px 20px;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+#products #head {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 0 10px;
+
+}
+
+#products #head h3 {
+    justify-self: left;
+    align-self: center;
+    margin: 0%;
+}
+
+#products #head a {
+    color: #0A77C4;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #0A77C4;
+    border-radius: 8px;
+}
+
+#products>div {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  
+    transition: all 0.3s ease;
+}
+
+#products div img {
+    width: 100%;
+    justify-self: center;
+    align-self: center;
+    border-radius: 12px;
+    height: 220px;
+    object-fit: contain;
+    padding: 10px;
+}
+#buttons {
+    display: flex;
+    margin-top: auto;  
+}
+
+#buttons button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9em;
+    background-color: #0A77C4;
+    color: white;
+}
+
+#buttons button:hover {
+    background-color: #084d7d;
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 4px 12px rgba(10, 119, 196, 0.4);
+}
+
+#review {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 4fr;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+#products div p {
+    margin: 5px 0;
+    text-align: left;
+}
+
+#review h3 {
+    grid-column: 1 / span 3;
+}
+
+#review div {
+    background-color: aliceblue;
+    border-radius: 16px;
+    width: 90%;
+    justify-self: center;
+    display: grid;
+    grid-template-rows: 1fr 4fr;
+    padding: 10px;
+}
+
+#review div h4 {
+    justify-self: left;
+    align-self: center;
+    padding-left: 20px;
+}
+
+#review div q {
+    align-self: center;
+    justify-self: center;
+}
+
+#cart {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+
+#cart b {
+    align-self: center;
+}
+
+#cart p {
+    background-color: rgb(142, 142, 255);
+    border-radius: 100%;
+    width: 90%;
+    height: 50%;
+    align-self: center;
+}
+
+#num {
+    background-color: rgb(0, 174, 255);
+    border-radius: 16px;
+    padding: 4px;
+}
+
+button {
+    width: 80%;
+    height: 40%;
+    border-radius: 16px;
+    justify-self: center;
+    align-self: center;
+    place-content: center;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 20px rgba(38, 16, 185, 0.507);
+    background: #319ae4;
+}
+
+footer {
+    background-color: #1E3A5F;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 4fr 1fr;
+    width: 100%;
+    color: #E8F4F8;
+}
+
+footer div ul {
+    padding-left: 0%;
+}
+
+footer div ul li a {
+    text-decoration: none;
+    color: aliceblue;
+}

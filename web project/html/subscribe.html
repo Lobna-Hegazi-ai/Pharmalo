@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe Form</title>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/styleTemp.css">
+    <link rel="stylesheet" href="/css/styleSub.css">
+
+    <style>
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 4fr 1fr;
+        }
+
+        form div {
+            display: grid;
+            grid-template-columns: 2fr 2fr 1fr;
+            padding: 10px;
+
+
+        }
+
+        form fieldset {
+
+            margin: 20px;
+            justify-self: center;
+            background-color: aliceblue;
+            padding: 20px;
+            border-radius: 16px;
+        }
+
+        form div label {
+            text-align: left;
+            padding-right: 20px;
+        }
+
+        form div input {
+            width: 90%;
+            justify-self: center;
+        }
+
+        legend {
+            background-color: aliceblue;
+            border: 2px black solid;
+            border-radius: 6px;
+            padding: 3px;
+            text-align: left;
+        }
+
+        #buttons {
+            grid-template-columns: 1/ span 2;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="top">
+            <img src="/img/logo.png" alt="">
+            <input type="text" placeholder="Search" onclick="window.location.href = '/html/products.html'">
+            <button id="cart" onclick="window.location.href='/html/cart.html'"><b>Cart</b>
+                <b id="num">0</b>
+            </button>
+            <button onclick="window.location.href='/html/services.html'">Services</button>
+        </div>
+
+        <div id="bottom">
+            <a href="/index.html">Home</a>
+            <a href="/html/products.html">Products</a>
+            <a href="/html/subscribe.html">Subscribe</a>
+            <a href="/html/contact.html">Contact Us</a>
+        </div>
+    </header>
+    <form action="https://sit.udst.edu.qa/processform.php" method="post" onsubmit="return validsubmit()">
+        <fieldset id="userinfo">
+            <legend>User Information</legend>
+            <div id="fullName">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Full Name"
+                    onblur="validname(document.getElementById('name'), document.getElementById('nameerror'))">
+                <span id="nameerror"></span>
+            </div>
+            <div id="userName">
+                <label for="user">User Name</label>
+                <input type="text" id="user" name="user" placeholder="User Name"
+                    onblur="validname(document.getElementById('user'), document.getElementById('usererror'))">
+                <span id="usererror"></span>
+            </div>
+            <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Password"
+                    onblur="passlength(this , document.getElementById('passerror'))">
+                <input type="checkbox" id="showpass" onclick="showPassword(document.getElementById('password') ,this)">
+                <span id="passerror"></span>
+            </div>
+            <div>
+                <label for="passconf">Confirm Password</label>
+                <input type="password" id="passconf" name="passconf" onblur="validpass()">
+                <input type="checkbox" id="showpassconf"
+                    onclick="showPassword(document.getElementById('passconf') , this)">
+                <span id="passconferror"></span>
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Email" onblur="validemail()">
+                <span id="email-error-msg"></span>
+            </div>
+            <div>
+                <label for="emailconf">Confirm Email</label>
+                <input type="email" id="emailconf" name="emailconf" placeholder="Confirm Email" onblur="emailconfe()">
+                <span id="emailconferror"></span>
+            </div>
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Phone Number" value="+974" onblur="validphone()">
+                <span id="phoneerror"></span>
+            </div>
+            <div >
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="18" max="100" step="1" onblur="calculateAge()">
+                <span id="ageerror"></span>
+            </div>
+            <div id="birhtDate">
+                <label for="date">Date of Birth</label>
+                <input type="date" id="date" name="date" onchange="calculateAge()">
+            </div>
+        </fieldset>
+        <fieldset id="shipping">
+            <legend>Shipping Information</legend>
+            <div>
+                <label for="buildingnum">Building Number</label>
+                <input type="text" name="buildingnum" id="buildingnum" onblur="validbuild()">
+                <span id="builderror"></span>
+            </div>
+            <div>
+                <label for="street">Street Name</label>
+                <input type="text" name="street" id="street" onblur="validstreet()">
+                <span id="streeterror"></span>
+            </div>
+            <div>
+                <label for="city">City</label>
+                <select name="city" id="city">
+                    <option value="doha">Doha</option>
+                    <option value="wakra">Al-Wakra</option>
+                    <option value="dukhan">Dukhan</option>
+                    <option value="lusail">Lusail</option>
+                </select>
+            </div>
+            <div>
+                <label for="subscribe">Subscribe to get the latest offers</label>
+                <input type="checkbox" name="subscribe" id="subscribe" value="yes">
+            </div>
+        </fieldset>
+
+        <fieldset id="buttons">
+
+            <input type="submit" onclick="return validsubmit()">
+            <input type="reset" onclick=" formreset()">
+
+        </fieldset>
+
+
+    </form>
+
+    <footer>
+        <div>
+            <h4>About</h4>
+            <p>Your Trusted Online Pharmacy <br>
+                Open 24/7 <br>
+                Fastest Delivery in Qatar</p>
+        </div>
+
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><a href="/html/contact.html">+974 4444 5555</a></li>
+                <li><a href="/html/contact.html">support@pharmalo.qa</a></li>
+                <li><a href="/html/contact.html">123 Healthcare Avenue</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social Media</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="/html/services.html">prescriptions</a></li>
+                <li><a href="/html/services.html">Skincare</a></li>
+                <li><a href="/html/services.html">Delivery</a></li>
+            </ul>
+        </div>
+
+        <address>
+            © 2025 Pharmalo Pharmacy. All rights reserved. | Established 2025
+        </address>
+    </footer>
+
+
+</body>
+<script>
+    updateCartCount()
+    function validname(name, error) {
+        if (name.value.trim() == "") {
+            name.style.borderColor = "red"
+            error.innerHTML = "Please enter a name"
+            error.style.color = "red"
+            return false
+        } else {
+            let num = name.value.length
+            for (let i = 0; i < num; i++) {
+                if (!isNaN(name.value[i]) && name.value[i] !== " ") {
+                    name.style.borderColor = "red"
+                    error.innerHTML = "Name must have no numbers"
+                    error.style.color = "red"
+                    return false
+                }
+            }
+        }
+        name.style.borderColor = ""
+        error.innerHTML = ""
+        error.style.color = ""
+        return true
+    }
+    function showPassword(box, check) {
+        if (check.checked) {
+            box.type = "text"
+        } else {
+            box.type = "password"
+        }
+
+    }
+    function passlength(pass, error) {
+        if (pass.value.length < 8) {
+            error.innerHTML = "Password should have 8 charachters or more"
+            error.style.color = "red"
+            pass.style.borderColor = "red"
+            return false
+        } else {
+            for (let i = 0; i < (pass.value.length); i++) {
+                if (pass.value[i] == " ") {
+                    error.innerHTML = "Password can't have space it it."
+                    error.style.color = "red"
+                    pass.style.borderColor = "red"
+                    return false
+                }
+            }
+        }
+        error.innerHTML = ""
+        error.style.color = ""
+        pass.style.borderColor = ""
+        return true
+    }
+    function validpass() {
+        let passconf = document.getElementById("passconf").value
+        let pass = document.getElementById("password").value
+        let error = document.getElementById("passconferror")
+        if (passconf == pass) {
+            error.innerHTML = ""
+            error.style.color = ""
+            return true
+        } else {
+
+            error.innerHTML = "Password confirmation should be the same as the Password"
+            error.style.color = "red"
+            return false
+        }
+
+    }
+    function validemail() {
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        let email = document.getElementById("email")
+        let msg = document.getElementById("email-error-msg")
+        if (emailPattern.test(email.value)) {
+            email.style.borderColor = "";
+            msg.innerHTML = "";
+
+            return true
+
+
+        } else {
+            email.style.borderColor = "red";
+            msg.innerHTML = "Please enter a valid email address";
+            msg.style.color = "red"
+            return false
+
+        }
+    }
+    function emailconfe() {
+        let emailconfirm = document.getElementById("emailconf")
+        let email = document.getElementById("email").value
+        let error = document.getElementById("emailconferror")
+
+        if (emailconfirm.value.trim() == email.trim()) {
+            error.innerHTML = ""
+            error.style.color = ""
+            emailconfirm.style.borderColor = ""
+            return true
+        } else {
+            emailconfirm.style.borderColor = "red"
+            error.innerHTML = "The confirmation email should match the email"
+            error.style.color = "red"
+            return false
+        }
+    }
+    function validphone() {
+        let phone = document.getElementById("phone")
+        let error = document.getElementById("phoneerror")
+        let phonenum = phone.value.trim()
+
+            if (!phonenum.startsWith("+974") || phonenum.length !== 12) {
+                phone.style.borderColor = "red"
+                error.innerHTML = "Enter a valid phone number"
+                error.style.color = "red"
+                return false
+            }
+
+            let digits = phonenum.substring(4) 
+            for (let i = 0; i < digits.length; i++) {
+                if (isNaN(digits[i]) || digits[i] === " ") {
+                    phone.style.borderColor = "red"
+                    error.innerHTML = "Enter a valid phone number"
+                    error.style.color = "red"
+                    return false
+                }
+            }
+
+            phone.style.borderColor = ""
+            error.innerHTML = ""
+            error.style.color = ""
+            return true
+        
+    }
+    function calculateAge() {
+        let birthdate = document.getElementById("date").value
+        let ageInput = document.getElementById("age")
+        let error = document.getElementById("ageerror")
+
+        if (birthdate == "") {
+            error.innerHTML = "Please enter your date of birth first"
+            error.style.color = "red"
+            ageInput.style.borderColor = "red"
+            return false
+        }
+
+        if (ageInput.value == "") {
+            error.innerHTML = "Please enter your age"
+            error.style.color = "red"
+            ageInput.style.borderColor = "red"
+            return false
+        }
+
+        let birthDate = new Date(birthdate)
+        let today = new Date()
+        let calculatedAge = today.getFullYear() - birthDate.getFullYear()
+        let monthDiff = today.getMonth() - birthDate.getMonth()
+
+        if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+            calculatedAge--
+        }
+
+        let enteredAge = parseInt(ageInput.value)
+
+        if (calculatedAge !== enteredAge) {
+            error.innerHTML = "Age doesn't match birth date. Calculated age is " + calculatedAge
+            error.style.color = "red"
+            ageInput.style.borderColor = "red"
+            return false
+        }
+
+        if (enteredAge < 18 || enteredAge > 100) {
+            error.innerHTML = "Age must be between 18 and 100"
+            error.style.color = "red"
+            ageInput.style.borderColor = "red"
+            return false
+        }
+
+        error.innerHTML = ""
+        error.style.color = ""
+        ageInput.style.borderColor = ""
+        return true
+    }
+    function validbuild() {
+        let building = document.getElementById("buildingnum")
+        let error = document.getElementById("builderror")
+        if (building.value.length > 3 || building.value.length == 0) {
+            building.style.borderColor = "red"
+            error.innerHTML = "Enter a valid building number"
+            error.style.color = "red"
+            return false
+        }
+        for (let i = 0; i < building.value.length; i++) {
+            if (isNaN(building.value[i])) {
+                building.style.borderColor = "red"
+                error.innerHTML = "Enter a valid building number"
+                error.style.color = "red"
+                return false
+            }
+        }
+        building.style.borderColor = ""
+        error.innerHTML = ""
+        error.style.color = ""
+        return true
+    }
+    function validstreet() {
+        let street = document.getElementById("street")
+        let error = document.getElementById("streeterror")
+        if (street.value.trim() == "") {
+            street.style.borderColor = "red"
+            error.innerHTML = "Enter a street name"
+            error.style.color = "red"
+            return false
+        }
+        street.style.borderColor = ""
+        error.innerHTML = ""
+        error.style.color = ""
+        return true
+
+    }
+    function formreset() {
+        let inputs = document.querySelectorAll('input')
+        inputs.forEach(function (input) {
+            input.style.borderColor = ""
+        })
+
+        let errors = document.querySelectorAll('span')
+        errors.forEach(function (error) {
+            error.innerHTML = ""
+            error.style.color = ""
+        })
+
+        document.getElementById("showpass").checked = false
+        document.getElementById("showpassconf").checked = false
+
+        document.getElementById("password").type = "password"
+        document.getElementById("passconf").type = "password"
+    }
+    function validsubmit() {
+        let name = validname(document.getElementById('name'), document.getElementById('nameerror'))
+        let username = validname(document.getElementById('user'), document.getElementById('usererror'))
+        let pass = passlength(document.getElementById('password'), document.getElementById('passerror'))
+        let passconf = validpass()
+        let email = validemail()
+        let emailconfirm = emailconfe()
+        let phone = validphone()
+        let age = calculateAge()
+        let building = validbuild()
+        let street = validstreet()
+
+        if (name && username && pass && passconf && email && emailconfirm && phone && age && building && street) {
+            return true
+        } else {
+            return false
+        }
+    }
+    function updateCartCount() {
+        const cart = localStorage.getItem('pharmalocart');
+        const cartArray = cart ? JSON.parse(cart) : [];
+        const totalItems = cartArray.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('num').textContent = totalItems;
+    }
+    updateCartCount()
+
+</script>
+
+</html>

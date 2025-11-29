@@ -1,0 +1,268 @@
+        body {
+            text-align: center;
+            background-color: rgb(196, 217, 235);
+            margin: auto;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            width: 100%;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+
+
+        }
+        
+
+        header div {
+            width: 100%;
+            place-content: center;
+
+
+        }
+
+        header div button a {
+            text-decoration: none;
+            color: black;
+        }
+
+        header div input {
+            width: 90%;
+            height: 40%;
+            justify-self: center;
+            align-self: center;
+            border-radius: 16px;
+        }
+
+        #top {
+            background-color: rgb(110, 180, 241);
+            display: grid;
+            grid-template-columns: 1fr 5fr 2fr 2fr;
+        }
+
+        #bottom {
+            background-color: rgb(147, 203, 253);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+        }
+
+        #bottom a {
+            align-self: center;
+        }
+
+        article {
+            background-color: rgb(88, 88, 251);
+            padding: 10px;
+            color: white;
+
+        }
+
+        #offers {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 1fr 4fr;
+        }
+
+        #offers h3 {
+            grid-column: 1/span 4;
+            text-align: left;
+            padding-left: 20px;
+            align-self: center;
+        }
+
+        #offers div {
+            background-color: rgb(235, 235, 243);
+            width: 80%;
+            justify-self: center;
+            border-radius: 16px;
+            display: grid;
+            grid-template-rows: 4fr 1fr;
+        }
+
+        #products {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: 1fr 4fr;
+            padding: 10px;
+        }
+
+        #products #head {
+            grid-column: 1/ span 6;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        #products #head h3 {
+            justify-self: left;
+            padding-left: 20px;
+            align-self: center;
+        }
+
+        #products #head a {
+            justify-self: right;
+            align-self: center;
+            padding-right: 20px;
+        }
+
+        #products>div {
+            background-color: aliceblue;
+            width: 90%;
+            justify-self: center;
+            border-radius: 16px;
+            display: grid;
+            grid-template-rows: 2fr 1fr 1fr 1fr;
+            height: 400px;
+        }
+
+
+        #review {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 1fr 4fr;
+            padding-bottom: 20px;
+
+        }
+
+        #review h3 {
+            grid-column: 1/ span 4;
+        }
+
+        #review div {
+            background-color: aliceblue;
+            border-radius: 16px;
+            width: 90%;
+            justify-self: center;
+
+
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        footer {
+            background-color: rgb(37, 0, 130);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 4fr 1fr;
+            width: 100%;
+            color: aliceblue;
+        }
+
+        footer div ul li a {
+            text-decoration: none;
+            color: aliceblue;
+        }
+
+        footer div ul {
+            padding-left: 0%;
+        }
+
+
+        address {
+            grid-column: 1 /span 4;
+        }
+
+        button {
+            width: 80%;
+            height: 40%;
+            border-radius: 16px;
+            justify-self: center;
+            align-self: center;
+            place-content: center;
+
+        }
+
+        button:hover {
+            transform: translateY(-3px) scale(1.1);
+
+            box-shadow: 0 6px 20px rgba(38, 16, 185, 0.507);
+
+            background: #0a77c4;
+        }
+
+        header div img {
+            width: 90%;
+            height: 90px;
+            justify-self: center;
+            align-self: center;
+        }
+
+        #offers div img {
+            width: 80%;
+            justify-self: center;
+            align-self: center;
+            border-radius: 16px;
+            max-height: 90%;
+        }
+
+        #products div img {
+            width: 80%;
+            justify-self: center;
+            align-self: center;
+            border-radius: 16px;
+            max-height: 90%;
+        }
+
+        #offers,
+        #products,
+        #review {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        #review div {
+            display: grid;
+            grid-template-rows: 1fr 4fr;
+            padding: 10px;
+        }
+
+        #review div h4 {
+            justify-self: left;
+            align-self: center;
+            padding-left: 20px;
+        }
+
+        #review div q {
+            align-self: center;
+            justify-self: center;
+        }
+        #cart {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+        }
+
+        #cart b {
+            align-self: center;
+        }
+
+        #cart p {
+            background-color: rgb(142, 142, 255);
+            border-radius: 100%;
+            width: 90%;
+            height: 50%;
+            align-self: center;
+
+        }
+        #num{
+            background-color: rgb(0, 174, 255);
+            border-radius: 16px;
+            padding: 4px;
+        }
+         #bottom a{
+            padding: 10px ;
+            width: fit-content;
+            justify-self: center;
+        }
+        #offers div:hover{
+            
+            transform: translateY(-3px) scale(1.1);
+
+            box-shadow: 0 6px 20px rgba(11, 36, 117, 0.507);
+
+            background: #53acec;
+        }

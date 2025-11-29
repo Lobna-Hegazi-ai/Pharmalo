@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/styleTemp.css">
+    <style>
+        details {
+            background: #f7f9fc;
+            border: 1px solid #dce3ef;
+            border-radius: 16px;
+            padding: 20px;
+            width: 80%;
+            text-align: left;
+            margin: auto;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        summary {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1a3b7b;
+            outline: none;
+        }
+
+        details[open] {
+            border: #1a3b7b solid 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="top">
+            <img src="/img/logo.png" alt="Pharmalo Logo" onclick="window.location.href='/index.html'">
+            <input type="text" placeholder="Search">
+            <button id="cart" onclick="window.location.href='/html/cart.html'"><b>Cart</b>
+                <span id="num">0</span>
+            </button>
+            <button onclick="window.location.href='/html/services.html'">Services</button>
+        </div>
+
+        <div id="bottom">
+            <a href="/index.html">Home</a>
+            <a href="/html/products.html">Products</a>
+            <a href="/html/subscribe.html">Subscribe</a>
+            <a href="/html/contact.html">Contact Us</a>
+        </div>
+    </header>
+    <section>
+        <h2>Our Services</h2>
+        <details>
+            <summary>24 Hours Delivery</summary>
+            <p>we have 24 hours delivery everywhere in Qatar, payment can be cash or card, and there is some speacial
+                offers exclusive for delivary services only</p>
+        </details>
+        <details>
+            <summary>Skincare Consultation</summary>
+            <p>Get personalized skincare recommendations from our certified specialists. We offer product guidance for
+                acne, dryness, aging, and sensitive skin, with options suitable for every skin type.</p>
+        </details>
+
+        <details>
+            <summary>Prescription Services</summary>
+            <p>We prepare and refill all types of medical prescriptions quickly and securely. Upload your prescription
+                online and get fast delivery or in-store pickup.</p>
+        </details>
+
+        <details>
+            <summary>24/7 Pharmacy Hotline</summary>
+            <p>Our professional pharmacists are available 24/7 to answer your questions, guide medication usage, and
+                offer emergency advice. Call us anytime for trusted support.</p>
+        </details>
+
+        <details>
+            <summary>Piercing Services</summary>
+            <p>We offer safe and hygienic ear and nose piercing performed using sterilized medical-grade tools. Suitable
+                for adults and children. Aftercare instructions included.</p>
+        </details>
+
+        <details>
+            <summary>First Aid Kits</summary>
+            <p>We provide complete first aid kits for homes, cars, offices, and sports teams. All kits include essential
+                supplies for burns, cuts, injuries, and emergencies.</p>
+        </details>
+
+        <details>
+            <summary>Subscribe to Earn Points & Offers</summary>
+            <p>Join our loyalty program to collect points on every purchase. Redeem them for discounts, exclusive
+                offers, and seasonal rewards. Subscribers also receive early access to new products.</p>
+        </details>
+    </section>
+
+    <footer>
+        <div>
+            <h4>About</h4>
+            <p>Your Trusted Online Pharmacy <br>
+                Open 24/7 <br>
+                Fastest Delivery in Qatar</p>
+        </div>
+
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><a href="/html/contact.html">+974 4444 5555</a></li>
+                <li><a href="/html/contact.html">support@pharmalo.qa</a></li>
+                <li><a href="/html/contact.html">123 Healthcare Avenue</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social Media</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="/html/services.html">prescriptions</a></li>
+                <li><a href="/html/services.html">Skincare</a></li>
+                <li><a href="/html/services.html">Delivery</a></li>
+            </ul>
+        </div>
+
+        <address>
+            © 2025 Pharmalo Pharmacy. All rights reserved. | Established 2025
+        </address>
+    </footer>
+
+
+</body>
+<script>
+    function updateCartCount() {
+        const cart = localStorage.getItem('pharmalocart');
+        const cartArray = cart ? JSON.parse(cart) : [];
+        const totalItems = cartArray.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('num').textContent = totalItems;
+    }
+    updateCartCount()
+</script>
+
+</html>

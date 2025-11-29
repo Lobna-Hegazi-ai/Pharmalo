@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmalo</title>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/styleTemp.css">
+    <link rel="stylesheet" href="/css/styleProducts.css">
+    
+</head>
+
+<body>
+    <header>
+        <div id="top">
+            <img src="/img/logo.png" alt="">
+            <input type="text" id="searchInput" placeholder="Search" onkeypress="handleSearch(event)">
+            <button id="cart" onclick="window.location.href='/html/cart.html'"><b>Cart</b>
+                <span id="num">0</span>
+            </button>
+            <button onclick="window.location.href='/html/services.html'">Services</button>
+        </div>
+
+        <div id="bottom">
+            <a href="/index.html">Home</a>
+            <a href="/html/products.html">Products</a>
+            <a href="/html/subscribe.html">Subscribe</a>
+            <a href="/html/contact.html">Contact Us</a>
+        </div>
+    </header>
+
+    <h2>Our Products</h2>
+
+    <section id="products">
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product1.jpeg" alt="">
+                <p id="name">Alfa Multi Vitamins Adult 100 Gummies</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">MultiVitamins daily gummies for Adults that doubles down on the essential nutrients
+                    you need to support overall health, to support your immune system.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">59 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Alfa Multi Vitamins Adult 100 Gummies', 59, '/img/product1.jpeg')">Add to cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product2.jpeg" alt="">
+                <p id="name">Hairburst Hair Vitamins 60's</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Herburst hair-growth vitamins combine 26 powerful ingredients, including biotin,
+                    collagen, and essential vitamins, to nourish hair from within, strengthen it, improve elasticity,
+                    and reduce breakage.
+                </p>
+                <p id="stars"><span>★★★</span>★★</p>
+                <p id="price">300 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Hairburst Hair Vitamins 60\'s', 300, '/img/product2.jpeg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product3.jpeg" alt="">
+                <p id="name">Naturali HairFall Arrest Shampoo</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Red Onion & Bhringraj | 3x Less Breakage | Reduces Hair Fall, Boosts Scalp Health &
+                    Hair Growth | For All Hair Types | For Men & Women | SLS Paraben Free | 340 ml
+                </p>
+                <p id="stars"><span>★★</span>★★★</p>
+                <p id="price">124 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Naturali HairFall Arrest Shampoo', 124, '/img/product3.jpeg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product4again.jpeg" alt="">
+                <p id="name">Daily Cleanse Shampoo + Conditioner</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Our kids’ 2-in-1 Shampoo + Conditioner (ages 4–12) uses Rice Protein, Tucuma Butter,
+                    and Avocado Oil to boost manageability, protect from damage, and add shine—sulfate-free and
+                    dermatologist-approved.
+                </p>
+                <p id="stars"><span>★★★★★</span></p>
+                <p id="price">25 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Daily Cleanse Shampoo + Conditioner', 25, '/img/product4again.jpeg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product5again.jpeg" alt="">
+                <p id="name">Sunscreen Ultra Light Lotion (90ml)</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">provides superior broad-spectrum UVA, UVB, and blue light protection with an
+                    ultra-light, non-greasy feel. Hydrates skin for up to 8 hours while leaving no white cast.
+                </p>
+                <p id="stars"><span>★</span>★★★★</p>
+                <p id="price">249 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Sunscreen Ultra Light Lotion (90ml)', 249, '/img/product5again.jpeg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product6.jpeg" alt="">
+                <p id="name">Saniderm Pimple Patches, 24-Pack</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Saniderm Pimple Patches absorb pus, protect blemishes, and speed healing. Clear,
+                    gentle, and dermatologist-approved, they reduce redness and prevent picking. Each pack includes 24
+                    patches in multiple sizes.
+                </p>
+                <p id="stars"><span></span>★★★★★</p>
+                <p id="price">16 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Saniderm Pimple Patches, 24-Pack', 16, '/img/product6.jpeg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product7.jpg" alt="">
+                <p id="name">Panadol® Extra Soluble 500mg/65mg</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Panadol Extra provides fast relief from headaches, body aches, and cold/flu pain.
+                    With 500mg Paracetamol + 65mg Caffeine, it works quicker than regular Paracetamol and is gentle on
+                    the stomach.
+                </p>
+                <p id="stars"><span>★★★</span>★★</p>
+                <p id="price">23 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Panadol® Extra Soluble 500mg/65mg', 23, '/img/product7.jpg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product8.webp" alt="">
+                <p id="name">Brufen Tablets 400Mg 30's</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">A pain reliever and fever reducer with anti-inflammatory benefits, powered by
+                    ibuprofen. It helps ease pain and treat various inflammatory conditions.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">30 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Brufen Tablets 400Mg 30\'s', 30, '/img/product8.webp')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product9.jpg" alt="">
+                <p id="name">MEDIFLOR PROSPAN COUGH SYRUP WITHOUT SUGAR 100ML</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Prospan sugar-free syrup is an ivy-based herbal medicine used to relieve productive
+                    coughs in adults, teens, and children over 2 years old.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">17 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('MEDIFLOR PROSPAN COUGH SYRUP WITHOUT SUGAR 100ML', 17, '/img/product9.jpg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product10.webp" alt="">
+                <p id="name">Fludrex Syrup, 120 ML</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Chlorpheniramine is a potent alkylamine antihistamine that works at low doses. It
+                    causes less drowsiness, is well absorbed, metabolized in the liver, and mostly excreted as
+                    metabolites.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">10 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Fludrex Syrup, 120 ML', 10, '/img/product10.webp')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product11.webp" alt="">
+                <p id="name">Otrivin Childern Nasal Spray 0.05%</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Otrivin Nasal Spray for Children contains xylometazoline to relieve nasal congestion
+                    from colds, allergies, and sinus issues, improving airflow temporarily.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">9 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Otrivin Childern Nasal Spray 0.05%', 9, '/img/product11.webp')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product12.webp" alt="">
+                <p id="name">Bepanthene Moisture Cream 30 GM</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Bepanthene Moisture Cream 30 g provides deep hydration and nourishment for dry and
+                    sensitive skin. It helps maintain soft, smooth, and healthy-looking skin throughout the day.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">35 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Bepanthene Moisture Cream 30 GM', 35, '/img/product12.webp')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product13.webp" alt="">
+                <p id="name">QV Face Make Up Removal Wipes 25 PC</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">QV Face Make Up Removal Wipes gently and effectively remove makeup while hydrating
+                    your skin. Each pack has 25 ultra-soft wipes suitable for all skin types, perfect for on-the-go or
+                    at-home use.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">38 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('QV Face Make Up Removal Wipes 25 PC', 38, '/img/product13.webp')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product14.webp" alt="">
+                <p id="name">Soskin Hydra Glow Brightness Lip Repair 4.5ML</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Soskin Hydra Glow Brightness Lip Repair hydrates, softens, and rejuvenates lips.
+                    Enriched with nourishing and brightening ingredients, it restores natural radiance and improves lip
+                    texture.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">90 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Soskin Hydra Glow Brightness Lip Repair 4.5ML', 90, '/img/product14.webp')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="product-left">
+                <img src="/img/product15.jpg" alt="">
+                <p id="name">Rice Up Brown Rice Chips Cheese 60G</p>
+            </div>
+
+            <div class="product-right">
+                <p id="description">Enjoy the creamy cheese flavor in a healthier chip made from wholegrain brown rice.
+                    Popped, not fried, gluten-free, and 50% less fat than regular chips, with fiber and olive oil for a
+                    balanced snack.
+                </p>
+                <p id="stars"><span>★★★★</span>★</p>
+                <p id="price">10 QAR</p>
+                <div id="buttons">
+                    <button onclick="addCart('Rice Up Brown Rice Chips Cheese 60G', 10, '/img/product15.jpg')">Add to cart</button>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div>
+            <h4>About</h4>
+            <p>Your Trusted Online Pharmacy <br>
+                Open 24/7 <br>
+                Fastest Delivery in Qatar</p>
+        </div>
+
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><a href="/html/contact.html">+974 4444 5555</a></li>
+                <li><a href="/html/contact.html">support@pharmalo.qa</a></li>
+                <li><a href="/html/contact.html">123 Healthcare Avenue</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social Media</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="/html/services.html">prescriptions</a></li>
+                <li><a href="/html/services.html">Skincare</a></li>
+                <li><a href="/html/services.html">Delivery</a></li>
+            </ul>
+        </div>
+
+        <address>
+            © 2025 Pharmalo Pharmacy. All rights reserved. | Established 2025
+        </address>
+    </footer>
+
+
+</body>
+<script>
+    
+    function handleSearch(event) {
+        if (event.key === 'Enter') {
+            searchProducts();
+        }
+    }
+    updateCartCount();
+    
+    function checkURLForSearch() {
+        const searchInput = document.getElementById('searchInput');
+        
+        const urlParams = new URLSearchParams(window.location.search);
+        const searchParam = urlParams.get('search');
+    
+        if (searchParam) {
+            searchInput.value = searchParam;
+            searchProducts();
+        }
+    }
+    updateCartCount();
+    
+    function searchProducts() {
+        const searchInput = document.querySelector('input[type="text"]');
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        const productCards = document.querySelectorAll('#products > div:not(#head)');
+
+        let visibleCount = 0;
+
+        if (searchTerm === '') {
+            productCards.forEach(card => {
+                card.style.display = 'grid';
+            });
+            removeNoResultsMessage();
+            return;
+        }
+
+        productCards.forEach(card => {
+            const name = card.querySelector('#name')?.textContent.toLowerCase() || '';
+            const description = card.querySelector('#description')?.textContent.toLowerCase() || '';
+
+            if (name.includes(searchTerm) || description.includes(searchTerm)) {
+                card.style.display = 'grid';
+                visibleCount++;
+            } else {
+                card.style.display = 'none';
+            }
+        });
+
+        if (visibleCount === 0) {
+            showNoResultsMessage();
+        } else {
+            removeNoResultsMessage();
+        }
+    }
+    updateCartCount();
+
+    function showNoResultsMessage() {
+        removeNoResultsMessage();
+
+        const productsSection = document.getElementById('products');
+        const message = document.createElement('div');
+        message.id = 'noResults';
+        message.style.gridColumn = '1 / span 6';
+        message.style.textAlign = 'center';
+        message.style.padding = '40px';
+        message.style.fontSize = '18px';
+        message.style.color = '#666';
+        message.innerHTML = 'No products found. Try a different search term.';
+
+        productsSection.appendChild(message);
+    }
+    updateCartCount();
+
+    function removeNoResultsMessage() {
+        const message = document.getElementById('noResults');
+        if (message) {
+            message.remove();
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('input', searchProducts);
+    });
+    
+    checkURLForSearch();
+    updateCartCount();
+    function addCart(name, price, image) {
+        const cart = localStorage.getItem('pharmalocart');
+        let cartArray = cart ? JSON.parse(cart) : [];
+
+        const existingItem = cartArray.find(item => item.name === name);
+
+        if (existingItem) {
+            existingItem.quantity++;
+        } else {
+            cartArray.push({
+                name: name,
+                price: price,
+                image: image,
+                quantity: 1
+            });
+        }
+
+        localStorage.setItem('pharmalocart', JSON.stringify(cartArray));
+
+        updateCartCount();
+
+        alert('Item added to cart!');
+    }
+
+    function updateCartCount() {
+        const cart = localStorage.getItem('pharmalocart');
+        const cartArray = cart ? JSON.parse(cart) : [];
+        const totalItems = cartArray.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('num').textContent = totalItems;
+    }
+    updateCartCount();
+</script>
+
+</html>

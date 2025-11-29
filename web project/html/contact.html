@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmalo</title>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/styleTemp.css">
+    <link rel="stylesheet" href="/css/contactresponsive.css">
+    <style>
+        aside {
+            display: grid;
+            grid-template-columns: 1fr 2.3fr;
+
+        }
+
+        aside section {
+            background-color: aliceblue;
+            text-align: left;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 16px;
+            padding-left: 20px;
+        }
+
+        h3,
+        h4 {
+            text-decoration: underline rgb(59, 114, 197);
+
+        }
+
+        #contactform div {
+            padding: 10px;
+            margin: auto;
+        }
+
+        fieldset {
+            width: 77%;
+            display: grid;
+            grid-template-columns: 1fr 1fr 0.5fr;
+        }
+
+        textarea {
+            width: 80%;
+            height: 100px;
+        }
+
+        #contactinfo {
+            padding-right: 0%;
+        }
+
+        iframe {
+            margin-right: 20px;
+        }
+
+        input {
+            width: 80%;
+
+        }
+
+        #buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="top">
+            <img src="/img/logo.png" alt="">
+            <input type="text" placeholder="Search" onclick="window.location.href = '/html/products.html'">
+            <button id="cart" onclick="window.location.href='/html/cart.html'"><b>Cart</b>
+                <span id="num">0</span>
+            </button>
+            <button onclick="window.location.href='/html/services.html'">Services</button>
+        </div>
+
+        <div id="bottom">
+            <a href="/index.html">Home</a>
+            <a href="/html/products.html">Products</a>
+            <a href="/html/subscribe.html">Subscribe</a>
+            <a href="/html/contact.html">Contact Us</a>
+        </div>
+    </header>
+    <aside>
+        <section id="contactinfo">
+            <h3>Contact Information</h3>
+            <div>
+                <h4>Address</h4>
+                <p>123 Healthcare Avenue <br>Doha, Qatar</p>
+            </div>
+            <div>
+                <h4>Bussiness Hours</h4>
+                <p>Sat - Thu: 8:00 AM - 10:00 PM <br>Friday: 2:00 PM - 10:00 PM</p>
+            </div>
+            <div>
+                <h4>Phone Number</h4>
+                <p>+974 4444 5555 <br>+974 5555 6666</p>
+            </div>
+            <div>
+                <h4>Email</h4>
+                <p>info@pharmalo.qa <br>support@pharmalo.qa</p>
+            </div>
+            <div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2774.4046996106767!2d51.47656888885498!3d25.360664000000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dcfb2722e9e9%3A0xd1b07d34e11ee6d5!2sUniversity%20of%20Doha%20for%20Science%20and%20Technology!5e1!3m2!1sen!2sqa!4v1763807553927!5m2!1sen!2sqa"
+                    width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        <section id="contactform">
+            <h3>Send a Massege</h3>
+            <form action="https://sit.udst.edu.qa/processform.php" method="post">
+                <div>
+                    <label for="name">Name</label> <br>
+                    <input type="text" name="name" id="name" placeholder="Enter Your Name"
+                        onblur="validname(this ,document.getElementById('nameerror'))"><br>
+                    <span id="nameerror"></span>
+                </div>
+                <div>
+                    <label for="contact">Prefered Contact Method</label><br>
+                    <fieldset>
+                        <label for="contact">Email</label>
+                        <input type="radio" name="contact" id="email" value="email" checked
+                            onclick="contactmethod()"><br>
+                        <label for="contact">Phone Call</label>
+                        <input type="radio" name="contact" id="phone" value="phone" onclick="contactmethod()"><br>
+                        <label for="contact">WhatsApp</label>
+                        <input type="radio" name="contact" id="msg" value="msg" onclick="contactmethod()">
+                    </fieldset>
+                </div>
+                <div>
+                    <label for="info" id="contactlabel">Email</label><br>
+                    <input type="text" name="userinfo" id="userinfo" placeholder="Enter Your Email"
+                        onblur="validmethod()"> <br>
+                    <span id="errorMsg"></span>
+
+                </div>
+                <div>
+                    <label for="text">Massege</label> <br>
+                    <textarea name="text" id="text" placeholder="Enter Your Massege" onblur="validmsg()"></textarea><br>
+                    <span id="texterror"></span>
+                </div>
+                <div id="buttons">
+                    <input type="submit" onclick="return validsubmit()">
+                    <input type="reset" onclick="formreset()">
+                </div>
+            </form>
+
+        </section>
+    </aside>
+
+    <footer>
+        <div>
+            <h4>About</h4>
+            <p>Your Trusted Online Pharmacy <br>
+                Open 24/7 <br>
+                Fastest Delivery in Qatar</p>
+        </div>
+
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><a href="/html/contact.html">+974 4444 5555</a></li>
+                <li><a href="/html/contact.html">support@pharmalo.qa</a></li>
+                <li><a href="/html/contact.html">123 Healthcare Avenue</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social Media</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="/html/services.html">prescriptions</a></li>
+                <li><a href="/html/services.html">Skincare</a></li>
+                <li><a href="/html/services.html">Delivery</a></li>
+            </ul>
+        </div>
+
+        <address>
+            © 2025 Pharmalo Pharmacy. All rights reserved. | Established 2025
+        </address>
+    </footer>
+
+
+</body>
+<script>
+    function validname(name, error) {
+        if (name.value.trim() == "") {
+            name.style.borderColor = "red"
+            error.innerHTML = "Please enter a name"
+            error.style.color = "red"
+            return false
+        } else {
+            let num = name.value.length
+            for (let i = 0; i < (num); i++) {
+                if (!isNaN(name.value[i]) && name.value[i] !== " ") {
+                    name.style.borderColor = "red"
+                    error.innerHTML = "Name must have no numbers"
+                    error.style.color = "red"
+                    return false
+                }
+            }
+        }
+        name.style.borderColor = ""
+        error.innerHTML = ""
+        error.style.color = ""
+        return true
+
+    }
+    function contactmethod() {
+        let contact = document.querySelector('input[name="contact"]:checked').value;
+        let label = document.getElementById("contactlabel");
+        let box = document.getElementById("userinfo");
+        let error = document.getElementById("errorMsg")
+
+        box.style.borderColor = "";
+        error.innerHTML = "";
+        error.style.color = "";
+
+        if (contact == "email") {
+            label.innerHTML = "Email";
+            box.placeholder = "Enter your email";
+            box.type = "email";
+            box.value = "";
+        } else if (contact == "phone" || contact == "msg") {
+            label.innerHTML = "Phone Number";
+            box.placeholder = "Enter your phone number";
+            box.type = "tel";
+            box.value = "+974";
+        }
+    }
+    function validmethod() {
+        box = document.getElementById("userinfo")
+
+        if (box.type == "text" || box.type == "email") {
+            let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            let email = box.value
+            let msg = document.getElementById("errorMsg")
+
+            if (emailPattern.test(email)) {
+                box.style.borderColor = "";
+                msg.innerHTML = "";
+                return true
+            } else {
+                box.style.borderColor = "red";
+                msg.innerHTML = "Please enter a valid email address";
+                msg.style.color = "red"
+                return false
+            }
+        } else if (box.type == "tel") {
+            let phone = box
+            let error = document.getElementById("errorMsg")
+            let phonenum = phone.value.trim()
+
+            if (!phonenum.startsWith("+974") || phonenum.length !== 12) {
+                phone.style.borderColor = "red"
+                error.innerHTML = "Enter a valid phone number"
+                error.style.color = "red"
+                return false
+            }
+
+            let digits = phonenum.substring(4) 
+            for (let i = 0; i < digits.length; i++) {
+                if (isNaN(digits[i]) || digits[i] === " ") {
+                    phone.style.borderColor = "red"
+                    error.innerHTML = "Enter a valid phone number"
+                    error.style.color = "red"
+                    return false
+                }
+            }
+
+            phone.style.borderColor = ""
+            error.innerHTML = ""
+            error.style.color = ""
+            return true
+        }
+    }
+    function validmsg() {
+        text = document.getElementById("text")
+        error = document.getElementById("texterror")
+        if (text.value.length == 0) {
+            text.style.borderColor = "red"
+            error.innerHTML = "Massage can not be empty"
+            error.style.color = "red"
+            return false
+        }
+        text.style.borderColor = ""
+        error.innerHTML = ""
+        error.style.color = ""
+        return true
+    }
+    function validsubmit() {
+        let name = validname(document.getElementById("name"), document.getElementById('nameerror'))
+        let method = validmethod()
+        let msg = validmsg()
+        if (name && method && msg) {
+            return true
+        } else {
+            return false
+        }
+    }
+    function formreset() {
+        let name = document.getElementById("name")
+        let nameerror = document.getElementById("nameerror")
+        let info = document.getElementById("userinfo")
+        let infoerror = document.getElementById("errorMsg")
+        let infolabel = document.getElementById("contactlabel")
+        let msg = document.getElementById("text")
+        let msgerror = document.getElementById("texterror")
+        name.style.borderColor = ""
+        info.style.borderColor = ""
+        msg.style.borderColor = ""
+        nameerror.innerHTML = ""
+        infoerror.innerHTML = ""
+        msgerror.innerHTML = ""
+        info.type = "email"
+        infolabel.innerHTML = "Email"
+        info.placeholder = "Enter your email"
+
+    }
+    function updateCartCount() {
+        const cart = localStorage.getItem('pharmalocart');
+        const cartArray = cart ? JSON.parse(cart) : [];
+        const totalItems = cartArray.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('num').textContent = totalItems;
+    }
+    updateCartCount()
+
+
+
+</script>
+
+</html>

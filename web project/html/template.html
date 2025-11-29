@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmalo</title>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/styleTemp.css">
+    <style>
+       
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="top">
+            <img src="/img/logo.png" alt="Pharmalo Logo" onclick="window.location.href='/index.html'">
+            <input type="text" placeholder="Search">
+            <button id="cart" onclick="window.location.href='#'"><b>Cart</b>
+                <span id="num">0</span>
+            </button>
+            <button onclick="window.location.href='/index.html'">Services</button>
+        </div>
+
+        <div id="bottom">
+            <a href="/index.html">Home</a>
+            <a href="/html/products.html">Products</a>
+            <a href="/html/subscribe.html">Subscribe</a>
+            <a href="/html/contact.html">Contact Us</a>
+        </div>
+    </header>
+
+    <footer>
+        <div>
+            <h4>About</h4>
+            <p>Your Trusted Online Pharmacy <br>
+                Open 24/7 <br>
+                Fastest Delivery in Qatar</p>
+        </div>
+
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><a href="/html/contact.html">+974 4444 5555</a></li>
+                <li><a href="/html/contact.html">support@pharmalo.qa</a></li>
+                <li><a href="/html/contact.html">123 Healthcare Avenue</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social Media</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="/html/services.html">prescriptions</a></li>
+                <li><a href="/html/services.html">Skincare</a></li>
+                <li><a href="/html/services.html">Delivery</a></li>
+            </ul>
+        </div>
+
+        <address>
+            © 2025 Pharmalo Pharmacy. All rights reserved. | Established 2025
+        </address>
+    </footer>
+
+
+</body>
+<script>
+    function addCart() {
+        let val = document.getElementById("num");
+        let cart = parseInt(val.innerText); 
+        cart = cart + 1;
+        val.innerText = cart; 
+
+    }
+</script>
+
+</html>

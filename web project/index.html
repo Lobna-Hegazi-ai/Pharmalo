@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmalo</title>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/styleHome.css">
+    <link rel="stylesheet" href="/css/styleTemp.css">
+    <style>
+        div a {
+            text-decoration: none;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="top">
+            <img src="/img/logo.png" alt="Pharmalo Logo" onclick="window.location.href='/index.html'">
+            <input type="text" id="searchInput" placeholder="Search Then Enter" onkeypress="handleSearch(event)">
+            <button id="cart" onclick="window.location.href='/html/cart.html'"><b>Cart</b>
+                <span id="num">0</span>
+            </button>
+            <button onclick="window.location.href='/html/services.html'">Services</button>
+        </div>
+
+        <div id="bottom">
+            <a href="/index.html">Home</a>
+            <a href="/html/products.html">Products</a>
+            <a href="/html/subscribe.html">Subscribe</a>
+            <a href="/html/contact.html">Contact Us</a>
+        </div>
+    </header>
+
+    <article id="description">
+        <h2>Welcome to Pharmalo</h2>
+        <p>
+            Your Trusted Online Pharmacy <br>
+            Open 24/7 <br>
+            Fastest Delivery in Qatar<br>
+        </p>
+    </article>
+
+    <section id="offers">
+        <h3>Special Offers</h3>
+
+        <div onclick="window.location.href='#'">
+            <img src="/img/offer1.jpeg" alt="Vitamin Offer">
+            <a href="#">Vitamin Offers</a>
+        </div>
+
+        <div onclick="window.location.href='#'">
+            <img src="/img/offer2.jpeg" alt=" Skincare Offer">
+            <a href="#">33% Off Skincare</a>
+        </div>
+
+        <div onclick="window.location.href='#'">
+            <img src="/img/offer3.jpeg" alt="Vitamin D3 Offer">
+            <a href="#">50% Off Vitamin D3</a>
+        </div>
+
+        <div onclick="window.location.href='#'">
+            <img src="/img/offer4.jpeg" alt="Sunscreen Offer">
+            <a href="#">40% Off Sunscreen</a>
+        </div>
+    </section>
+
+    <section id="products">
+        <section id="head">
+            <h3>Popular Products</h3>
+            <a href="/html/products.html">View all</a>
+        </section>
+
+        <div>
+            <img src="/img/product1.jpeg" alt="" onclick="window.location.href = '/html/products.html'">
+            <p>Alfa Multi Vitamins Adult 100 Gummies</p>
+            <p>59 QAR</p>
+            <div id="buttons">
+                <button onclick="addCart('Alfa Multi Vitamins Adult 100 Gummies', 59, '/img/product1.jpeg')">Add to
+                    cart</button>
+            </div>
+        </div>
+
+        <div>
+            <img src="/img/product2.jpeg" alt="" onclick="window.location.href = '/html/products.html'">
+            <p>Hairburst Hair Vitamins 60's</p>
+            <p>300 QAR</p>
+            <div id="buttons">
+                <button onclick="addCart('Hairburst Hair Vitamins 60\'s', 300, '/img/product2.jpeg')">Add to
+                    cart</button>
+            </div>
+        </div>
+
+        <div>
+            <img src="/img/product3.jpeg" alt="" onclick="window.location.href = '/html/products.html'">
+            <p>Naturali HairFall Arrest Shampoo</p>
+            <p>124 QAR</p>
+            <div id="buttons">
+                <button onclick="addCart('Naturali HairFall Arrest Shampoo', 124, '/img/product3.jpeg')">Add to
+                    cart</button>
+            </div>
+        </div>
+
+        <div>
+            <img src="/img/product4again.jpeg" alt="" onclick="window.location.href = '/html/products.html'">
+            <p>Daily Cleanse Shampoo + Conditioner</p>
+            <p>25 QAR</p>
+            <div id="buttons">
+                <button onclick="addCart('Daily Cleanse Shampoo + Conditioner', 25, '/img/product4again.jpeg')">Add to
+                    cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="review">
+        <h3>What our customers say</h3>
+        <div>
+            <h4>Fatima Al-Mansouri:</h4>
+            <q>Pharmalo has been a lifesaver for our family! The online ordering is so convenient, and the delivery is
+                always fast. The pharmacists are knowledgeable and always ready to answer questions. I highly recommend
+                their services to everyone in Qatar.</q>
+        </div>
+
+        <div>
+            <h4>Ahmed Hassan:</h4>
+            <q>I've been ordering from Pharmalo for over a year now. The quality of products is excellent, and prices
+                are very competitive. What I appreciate most is the genuine care they show for customer health and
+                wellbeing. Five stars!</q>
+        </div>
+
+        <div>
+            <h4>Sarah Johnson</h4>
+            <q>As a busy professional, I don't have time to visit pharmacies. Pharmalo's 24/7 service and same-day
+                delivery have made managing my health so much easier. The website is user-friendly and the customer
+                support is outstanding.</q>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <h4>About</h4>
+            <p>Your Trusted Online Pharmacy <br>
+                Open 24/7 <br>
+                Fastest Delivery in Qatar</p>
+        </div>
+
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><a href="/html/contact.html">+974 4444 5555</a></li>
+                <li><a href="/html/contact.html">support@pharmalo.qa</a></li>
+                <li><a href="/html/contact.html">123 Healthcare Avenue</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social Media</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="/html/services.html">prescriptions</a></li>
+                <li><a href="/html/services.html">Skincare</a></li>
+                <li><a href="/html/services.html">Delivery</a></li>
+            </ul>
+        </div>
+
+        <address>
+            © 2025 Pharmalo Pharmacy. All rights reserved. | Established 2025
+        </address>
+    </footer>
+
+
+</body>
+<script>
+    function addCart(name, price, image) {
+        const cart = localStorage.getItem('pharmalocart');
+        let cartArray = cart ? JSON.parse(cart) : [];
+
+        const existingItem = cartArray.find(item => item.name === name);
+
+        if (existingItem) {
+            existingItem.quantity++;
+        } else {
+            cartArray.push({
+                name: name,
+                price: price,
+                image: image,
+                quantity: 1
+            });
+        }
+
+        localStorage.setItem('pharmalocart', JSON.stringify(cartArray));
+
+        updateCartCount();
+
+        alert('Item added to cart!');
+    }
+
+    function updateCartCount() {
+        const cart = localStorage.getItem('pharmalocart');
+        const cartArray = cart ? JSON.parse(cart) : [];
+        const totalItems = cartArray.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('num').textContent = totalItems;
+    }
+    function handleSearch(event) {
+        if (event.key === 'Enter') {
+            const searchInput = document.getElementById('searchInput');
+            const searchTerm = searchInput.value.trim();
+
+            if (searchTerm) {
+                window.location.href = `/html/products.html?search=${encodeURIComponent(searchTerm)}`;
+            } else {
+                window.location.href = '/html/products.html';
+            }
+        }
+    }
+    updateCartCount();
+</script>
+
+</html>
